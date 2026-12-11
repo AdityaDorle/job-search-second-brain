@@ -1,0 +1,52 @@
+GET STARTED
+
+Find jobs opens your ranked discovery inbox. Refresh employer feeds checks the enabled public boards for AI and data titles in recognized India and UAE locations. Use Sources to add an employer by its Ashby or Greenhouse board slug, pause a feed, or open a portal for manual capture. Paste a posting saves its original URL and description.
+
+To review puts explicit early-career signals first, then uses your role preference, recognized skill terms shared with your profile and source publication date. Check experience means the wording needs review. Senior titles have their own view. A mention can also occur in a preferred qualification. Read the quoted wording and full description before assigning fit points.
+
+Review in pipeline saves one Found record and opens it for editing. Opening it again returns to that record. Applicant count, eligibility and fit points stay blank until assessed. A refreshed capture updates the inbox copy. Your edited application record keeps its own version. Left feed means the opening disappeared from a successful matching feed. A failed refresh keeps the previous results and records the error in Refresh history.
+
+Open Profile & targets in the sidebar. Enter your evidence, relocation preferences, salary expectations and UAE work authorization. The four controls set the fit and competition cutoffs and your weekly targets.
+
+Open Job Pipeline and select Add job. Paste the original description under Posting. The other tabs hold the scoring evidence, eligibility checks and application history. Select a row and choose Edit or double-click it to see every field. Select a view to open an action queue. Search covers all fields in that tracker. Click a column heading to sort.
+
+FIT AND COMPETITION
+
+Skills match, 0–40. Divide the mandatory skills you can demonstrate by the total required and multiply by 40. Count half credit for guided use you can explain. Count accepted alternatives as one requirement.
+
+Fresher access, 0–25. Give 25 for an explicit graduate opening, 20 for a range starting at zero, 15 if internships or projects explicitly substitute for experience and 5 for a confirmed mismatch below two mandatory years. Leave unclear requirements blank.
+
+Learning value, 0–15. Award five points each for a relevant deliverable, mentorship or technical review, and testing, deployment or evaluation work explicitly described.
+
+Salary and location, 0–20. Award ten points for each confirmed match. Leave this component blank when the pay basis or location eligibility is unknown. A personal dealbreaker can be recorded under Eligibility.
+
+Competition inputs run from 1 to 5. Use 1 for a direct or narrowly distributed role, 3 for a specialist board or standard external form, and 5 for a promoted role, broad board or one-click route, according to the signal being assessed. For an actual applicant count, score 1 for 0–24, 3 for 25–99 and 5 for 100+. Preserve the exact posted label. Leave the applicant signal blank for clicks or a range spanning bands. Posting age is calculated.
+
+Fit needs all four components. Competition needs three signals and rounds their mean to the nearest integer. An applicant signal of four or five sets the minimum. Apply first requires at least four signals, a current posting (today through six days ago), a clear screen, a URL, and your fit and competition thresholds. Under default settings these are fit ≥75 and competition ≤2.
+
+Mark a confirmed pay-to-apply scheme, unpaid internship, disguised mandatory two-to-five-year requirement, unverifiable employer after checking, or clearly senior mandatory stack as Reject. Use Verify while evidence is incomplete. For UAE roles record sponsorship fit, eligibility from your current location, and employer verification. Failed checks or a passed deadline yield SKIP on open jobs.
+
+USING THE TRACKERS
+
+Company Radar schedules the next careers-page check from Last checked and Check every (days). Add a company before it has an opening.
+
+Skills Gap Tracker counts postings with a URL and an exact skill tag. Enter comma- or pipe-separated mandatory skills on the job, such as SQL, Python, PySpark. Add one row per skill you want to track. Spark and PySpark count separately.
+
+Resume & Outreach Vault holds file paths or links and reusable copy. Keep one row per resume version or personalized message. Record Sent on after sending. Cold email and LinkedIn DM rows with a send date count in the weekly totals.
+
+Interview Prep Bank contains six starter questions. Add your own answer and weak spots. Set Review due to put the question in Practise today when the date arrives.
+
+Weekly Review Log takes a Monday date. It counts applications by Applied on, responses by First response on and outreach by Sent on. Set Status and Applied on when you submit a job. Keep a job URL for weekly counting. Each response is counted in the week it arrives.
+
+DAILY AND WEEKLY
+
+Daily, spend 10 minutes on Radar and one niche source, 10 screening, 20 tailoring an application or message and 5 logging dates and next actions. For help with a description, select its Pipeline row and click Copy for AI review. Paste the copied text into your AI chat. Review the included profile before sharing.
+
+Weekly, spend 30 minutes reviewing the pipeline and replies, 25 on follow-ups, 20 on skills, 25 on company discovery and 20 planning next week. The initial targets are ten applications and five personalized messages.
+
+LOCAL STORAGE
+
+The app saves into data/job-search.sqlite3 inside the application folder. It starts from the supplied workbook snapshot. Subsequent edits live in the app. Back up database makes a consistent SQLite copy. To restore, close every app window and preserve a copy of your current database before replacing it with a backup.
+
+Ctrl+N adds a record. Ctrl+F focuses search. Ctrl+S saves an open editor.
+

@@ -1,0 +1,490 @@
+{
+  "Job Pipeline": {
+    "fields": {
+      "Company": {
+        "type": "text"
+      },
+      "Role": {
+        "type": "text"
+      },
+      "Country": {
+        "type": "choice",
+        "choices": [
+          "India",
+          "UAE"
+        ]
+      },
+      "City": {
+        "type": "text"
+      },
+      "Portal/Source": {
+        "type": "text"
+      },
+      "URL": {
+        "type": "text"
+      },
+      "Date posted": {
+        "type": "date"
+      },
+      "Applicant count (if shown)": {
+        "type": "text"
+      },
+      "Experience required": {
+        "type": "text"
+      },
+      "Salary": {
+        "type": "text"
+      },
+      "Skills required": {
+        "type": "text"
+      },
+      "Fit score (0–100)": {
+        "type": "calculated"
+      },
+      "Competition score (1–5)": {
+        "type": "calculated"
+      },
+      "Status": {
+        "type": "choice",
+        "choices": [
+          "Found",
+          "Shortlisted",
+          "Applied",
+          "Followed up",
+          "Interview",
+          "Rejected",
+          "Offer"
+        ]
+      },
+      "Next action": {
+        "type": "text"
+      },
+      "Deadline": {
+        "type": "date"
+      },
+      "Role family": {
+        "type": "choice",
+        "choices": [
+          "AI Engineer",
+          "Generative AI Engineer",
+          "Data Engineer",
+          "Data Scientist",
+          "Data Analyst"
+        ]
+      },
+      "Applied on": {
+        "type": "date"
+      },
+      "First response on": {
+        "type": "date"
+      },
+      "Next action due": {
+        "type": "date"
+      },
+      "Screen": {
+        "type": "choice",
+        "choices": [
+          "Clear",
+          "Verify",
+          "Reject"
+        ]
+      },
+      "Screen evidence": {
+        "type": "text"
+      },
+      "Skills match /40": {
+        "type": "integer",
+        "min": 0,
+        "max": 40
+      },
+      "Fresher access /25": {
+        "type": "integer",
+        "min": 0,
+        "max": 25
+      },
+      "Learning value /15": {
+        "type": "integer",
+        "min": 0,
+        "max": 15
+      },
+      "Salary/location /20": {
+        "type": "integer",
+        "min": 0,
+        "max": 20
+      },
+      "Portal reach": {
+        "type": "integer",
+        "min": 1,
+        "max": 5
+      },
+      "Applicant signal": {
+        "type": "integer",
+        "min": 1,
+        "max": 5
+      },
+      "Posting age signal": {
+        "type": "calculated"
+      },
+      "Apply route": {
+        "type": "integer",
+        "min": 1,
+        "max": 5
+      },
+      "Role visibility": {
+        "type": "integer",
+        "min": 1,
+        "max": 5
+      },
+      "Competition evidence": {
+        "type": "text"
+      },
+      "Verdict": {
+        "type": "calculated"
+      },
+      "Sponsorship fit": {
+        "type": "choice",
+        "choices": [
+          "Meets",
+          "Fails",
+          "Unknown",
+          "Not applicable"
+        ]
+      },
+      "Outside-UAE fit": {
+        "type": "choice",
+        "choices": [
+          "Meets",
+          "Fails",
+          "Unknown",
+          "Not applicable"
+        ]
+      },
+      "Employer verified": {
+        "type": "choice",
+        "choices": [
+          "Yes",
+          "No",
+          "Unknown"
+        ]
+      },
+      "Resume version": {
+        "type": "text"
+      }
+    },
+    "records": []
+  },
+  "Company Radar": {
+    "fields": {
+      "Company": {
+        "type": "text"
+      },
+      "Country": {
+        "type": "choice",
+        "choices": [
+          "India",
+          "UAE",
+          "Both"
+        ]
+      },
+      "Funding stage": {
+        "type": "choice",
+        "choices": [
+          "Bootstrapped",
+          "Pre-seed",
+          "Seed",
+          "Series A",
+          "Series B+",
+          "Public",
+          "Other",
+          "Unknown"
+        ]
+      },
+      "Tech stack": {
+        "type": "text"
+      },
+      "Hiring contact": {
+        "type": "text"
+      },
+      "Careers page": {
+        "type": "text"
+      },
+      "Notes": {
+        "type": "text"
+      },
+      "Last checked": {
+        "type": "date"
+      },
+      "Check every (days)": {
+        "type": "integer",
+        "min": 1,
+        "max": 365
+      },
+      "Next check": {
+        "type": "calculated"
+      },
+      "Evidence URL": {
+        "type": "text"
+      }
+    },
+    "records": []
+  },
+  "Skills Gap Tracker": {
+    "fields": {
+      "Skill": {
+        "type": "text"
+      },
+      "Postings requiring skill": {
+        "type": "calculated"
+      },
+      "My level": {
+        "type": "choice",
+        "choices": [
+          "Unassessed",
+          "New",
+          "Guided",
+          "Independent",
+          "Can explain trade-offs"
+        ]
+      },
+      "Learning resource": {
+        "type": "text"
+      },
+      "Status": {
+        "type": "choice",
+        "choices": [
+          "Backlog",
+          "Learning",
+          "Practising",
+          "Demonstrated"
+        ]
+      },
+      "Evidence or next exercise": {
+        "type": "text"
+      }
+    },
+    "records": []
+  },
+  "Resume & Outreach Vault": {
+    "fields": {
+      "Asset name": {
+        "type": "text"
+      },
+      "Type": {
+        "type": "choice",
+        "choices": [
+          "Resume",
+          "Cover letter",
+          "Cold email",
+          "LinkedIn DM",
+          "Referral contact",
+          "Evidence",
+          "Profile"
+        ]
+      },
+      "Role family": {
+        "type": "choice",
+        "choices": [
+          "AI Engineer",
+          "Generative AI Engineer",
+          "Data Engineer",
+          "Data Scientist",
+          "Data Analyst"
+        ]
+      },
+      "Company": {
+        "type": "text"
+      },
+      "Job URL": {
+        "type": "text"
+      },
+      "Contact or channel": {
+        "type": "text"
+      },
+      "Version": {
+        "type": "text"
+      },
+      "File or source URL": {
+        "type": "text"
+      },
+      "Copy or evidence": {
+        "type": "text"
+      },
+      "Status": {
+        "type": "choice",
+        "choices": [
+          "Draft",
+          "Ready",
+          "Sent",
+          "Archived"
+        ]
+      },
+      "Sent on": {
+        "type": "date"
+      }
+    },
+    "records": [
+      {
+        "Asset name": "Resume outline",
+        "Type": "Resume",
+        "Copy or evidence": "[Role] | [education] | [verified skills] | [project and contribution] | [evidence link]",
+        "Status": "Draft"
+      },
+      {
+        "Asset name": "Cover letter outline",
+        "Type": "Cover letter",
+        "Copy or evidence": "I am applying for [role]. Your posting mentions [specific task]. In [real project] I [action], which [verified result]. I would welcome the chance to discuss [relevant problem].",
+        "Status": "Draft"
+      },
+      {
+        "Asset name": "Recruiter introduction",
+        "Type": "Cold email",
+        "Copy or evidence": "Hi [name], I saw [role] on [source]. The team needs [JD task]. In [real project] I [specific contribution]. Here is [artifact]. Would you be open to discussing how the team approaches [question]?",
+        "Status": "Draft"
+      },
+      {
+        "Asset name": "Short introduction",
+        "Type": "LinkedIn DM",
+        "Copy or evidence": "Hi [name], your [role] opening mentions [task]. I worked on [verified related project]. Would [artifact] be useful to the hiring team?",
+        "Status": "Draft"
+      },
+      {
+        "Asset name": "Referral contact card",
+        "Type": "Referral contact",
+        "Copy or evidence": "[How we know each other] | [role of interest] | [last conversation] | [agreed next step]",
+        "Status": "Draft"
+      }
+    ]
+  },
+  "Interview Prep Bank": {
+    "fields": {
+      "Question": {
+        "type": "text"
+      },
+      "Role family": {
+        "type": "choice",
+        "choices": [
+          "AI Engineer",
+          "Generative AI Engineer",
+          "Data Engineer",
+          "Data Scientist",
+          "Data Analyst"
+        ]
+      },
+      "Topic": {
+        "type": "choice",
+        "choices": [
+          "SQL",
+          "Python",
+          "ML",
+          "GenAI/RAG",
+          "System design basics",
+          "Case studies"
+        ]
+      },
+      "My answer": {
+        "type": "text"
+      },
+      "Weak spots": {
+        "type": "text"
+      },
+      "Confidence": {
+        "type": "choice",
+        "choices": [
+          "New",
+          "Weak",
+          "Developing",
+          "Ready"
+        ]
+      },
+      "Practice date": {
+        "type": "date"
+      },
+      "Review due": {
+        "type": "date"
+      },
+      "Review state": {
+        "type": "calculated"
+      }
+    },
+    "records": [
+      {
+        "Question": "How would you return the latest event per user if two events can share a timestamp?",
+        "Role family": "Data Engineer",
+        "Topic": "SQL"
+      },
+      {
+        "Question": "How would you process a CSV file larger than memory and verify that every record was read?",
+        "Role family": "Data Engineer",
+        "Topic": "Python"
+      },
+      {
+        "Question": "How would you find target leakage before training a model?",
+        "Role family": "Data Scientist",
+        "Topic": "ML"
+      },
+      {
+        "Question": "How would you tell whether an incorrect RAG answer came from retrieval or generation?",
+        "Role family": "Generative AI Engineer",
+        "Topic": "GenAI/RAG"
+      },
+      {
+        "Question": "How would you design an inference endpoint for a model with variable latency?",
+        "Role family": "AI Engineer",
+        "Topic": "System design basics"
+      },
+      {
+        "Question": "A dashboard shows a drop in conversion. Which checks would you run first?",
+        "Role family": "Data Analyst",
+        "Topic": "Case studies"
+      }
+    ]
+  },
+  "Weekly Review Log": {
+    "fields": {
+      "Week starting Monday": {
+        "type": "date"
+      },
+      "Applications sent": {
+        "type": "calculated"
+      },
+      "Responses": {
+        "type": "calculated"
+      },
+      "Personalized outreach sent": {
+        "type": "calculated"
+      },
+      "Applications remaining": {
+        "type": "calculated"
+      },
+      "Outreach remaining": {
+        "type": "calculated"
+      },
+      "What’s working": {
+        "type": "text"
+      },
+      "What to change": {
+        "type": "text"
+      },
+      "Evidence or source": {
+        "type": "text"
+      }
+    },
+    "records": []
+  },
+  "profile": {
+    "High fit minimum": "75",
+    "Low competition maximum": "2",
+    "Weekly application target": "10",
+    "Weekly outreach target": "5",
+    "Name": "",
+    "Degree and graduation year": "",
+    "Current city and relocation": "",
+    "UAE visa / sponsorship need": "",
+    "India salary floor (INR LPA)": "",
+    "UAE salary floor (AED/month)": "",
+    "Core skills and evidence": "",
+    "Projects and personal contribution": "",
+    "Internships and certifications": "",
+    "Role preference": "AI Engineer > Generative AI Engineer > Data Engineer > Data Scientist > Data Analyst"
+  }
+}
