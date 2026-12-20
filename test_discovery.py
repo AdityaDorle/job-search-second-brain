@@ -14,6 +14,37 @@ def posting(**changes):
     return {**raw,**changes}
 
 
+class ExperienceTests(unittest.TestCase):
+    def test_range_starts_at_the_lower_bound(self):
+        for phrase in (
+            "1 - 3 years of relevant Machine Learning experience",
+            "2 to 7 years of hands-on ML engineering experience",
+            "2–5 years in data science or a related field",
+            "3—6 yrs in applied AI",
+            "4+ years in ML engineering",
+            "At least 2–3 years of research experience",
+            "1 year of experience",
+        ):
+            with self.subTest(phrase=phrase):
+                self.assertEqual(evidence("Junior AI Engineer", phrase),
+                                 ("Check experience", phrase))
+
+    def test_zero_minimum_is_not_the_upper_bound(self):
+        for phrase in ("0-2 years of experience", "0 to 3 years in data science",
+                       "0 – 1 yr of experience"):
+            with self.subTest(phrase=phrase):
+                self.assertEqual(evidence("AI Engineer", phrase)[0], "Early-career signal")
+
+    def test_second_requirement_still_needs_review(self):
+        text = "0–2 years of experience. At least 1 year in data science."
+        self.assertEqual(evidence("AI Engineer", text),
+                         ("Check experience", "At least 1 year in data science"))
+
+    def test_separate_sentences_do_not_form_a_requirement(self):
+        text = "Our team doubled in 3 years. Experience is optional."
+        self.assertEqual(evidence("Junior Data Analyst", text)[0], "Early-career signal")
+
+
 class DiscoveryTests(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
@@ -90,4 +121,3 @@ class DiscoveryTests(unittest.TestCase):
 
 if __name__=="__main__":
     unittest.main()
-

@@ -24,8 +24,20 @@ FAMILIES = [
     ("AI Engineer", r"\bai\b|\bml\b|machine learning|deep learning|computer vision|\bnlp\b"),
 ]
 SENIOR = re.compile(r"\b(senior|sr\.?|staff|principal|lead|director|head|manager|architect)\b", re.I)
-JUNIOR = re.compile(r"\b(fresher[s]?|new grad(?:uate)?s?|recent graduates?|entry[- ]level|early[- ]career|junior|trainee|intern(?:ship)?|graduate trainee|graduate engineer)\b|\b0\s*[-–]\s*[12]\s*years?", re.I)
-YEARS = re.compile(r"\b(?:minimum(?: of)? |at least )?([2-9]|[1-9]\d)\s*(?:\+|[-–]\s*\d+)?\s*(?:years?|yrs?)\b.{0,30}\bexperience\b", re.I)
+YEAR_RANGE = r"[ \t]*(?:[-–—]|\bto\b)[ \t]*"
+JUNIOR = re.compile(
+    r"\b(fresher[s]?|new grad(?:uate)?s?|recent graduates?|entry[- ]level|early[- ]career|"
+    r"junior|trainee|intern(?:ship)?|graduate trainee|graduate engineer)\b"
+    rf"|\b0{YEAR_RANGE}[123][ \t]*(?:years?|yrs?)\b", re.I,
+)
+# Match the entire range, including zero, so the upper end cannot be
+# mistaken for the minimum. Keep the nearby wording for manual review.
+YEARS = re.compile(
+    r"\b(?:minimum(?: of)? |at least )?(?P<minimum>\d{1,2})"
+    rf"(?:{YEAR_RANGE}\d{{1,2}})?[ \t]*\+?[ \t]*(?:years?|yrs?)\b"
+    r"(?:[^\n.!?;]{0,65}?\bexperience\b|[ \t]+(?:in|working (?:in|with)|building|developing)"
+    r"[ \t]+[^\n.!?;]{1,70})", re.I,
+)
 SKILL_WORDS = ("Python", "SQL", "Pandas", "NumPy", "PyTorch", "TensorFlow", "LangChain", "RAG", "Spark", "PySpark", "Power BI", "dbt", "Airflow", "Docker", "AWS", "Azure", "GCP", "MLflow", "scikit-learn", "Tableau", "Snowflake", "Kafka")
 
 
@@ -88,10 +100,10 @@ def markets(location):
 def evidence(title, description):
     if SENIOR.search(title) or re.search(r"\b(?:engineer|sde)\s*(?:3|iii|iv|4)\b",title,re.I):
         return "Senior title", title
-    years = YEARS.search(description)
+    for years in YEARS.finditer(description):
+        if int(years["minimum"]) > 0:
+            return "Check experience", years.group().strip()
     early = JUNIOR.search(title+"\n"+description)
-    if years:
-        return "Check experience", years.group().strip()
     if early:
         return "Early-career signal", early.group()
     return "Check experience", "The captured text has no recognized early-career signal."
@@ -271,4 +283,3 @@ class Inbox:
                 data["Apply route"]="3"
                 data["Competition evidence"]="Employer ATS board. Confirm application steps. Applicant count and visibility unverified."
             return self.store._insert(JOBS,validate(JOBS,data))
-

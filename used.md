@@ -1,14 +1,30 @@
-# What counts as used?
+# What counts as an application?
 
-A saved link tells me I noticed an opening. I need a different record to say I applied. For that I want the same job URL in my pipeline, a submission date on or after the capture date, and a submission I can check against a receipt or an employer portal. The receipt stays private.
+I count a job as used when I submit an application. Opening a link, adding a job to the pipeline or sending a question about eligibility each tells me something different. Even a rejection counts as evidence of a submission.
 
-The December snapshot had nine saved links and no pipeline entries. There’s no application outcome to score for those nine. A blank date could mean I was still deciding, I ran out of time, or I applied elsewhere and never logged it.
+**Current result — unscored.** I have nine saved jobs from 11 December 2026. The app snapshot contains no pipeline entries for them, and I have no separate application history to check. I can’t infer a pass from an empty field.
 
-## What I could test with these records
+## How I’ll record a decision
 
-I hid the descriptions and asked which titles were worth opening for a fresher. Then I read the requirements. A **yes** means the opening itself explicitly gave a beginner a way in, including a graduate scheme or paid internship. A hard experience floor above zero without a stated alternative earns **no** for this exercise. **Unclear** means the evidence falls short either way.
+| Value in `application_outcome` | What it means | What I keep |
+| --- | --- | --- |
+| `submitted` | I submitted the application | `applied_on`, a matching job reference and private confirmation |
+| `passed` | I deliberately decided against it | `decision_on` and a brief `decision_reason` |
+| `pending` | I’m still deciding | The next action in my private pipeline |
+| `unrecorded` | I can’t reconstruct the decision | Blank dates until I can verify it |
+| `outside study` | A public example collected for screening | No inference about my own activity |
 
-This tests one part of screening. Someone can meet the experience requirement and still be unable to apply. Row 8 is exactly that kind of question.
+Before a personal test I’ll take consecutive older saves, lock the outcomes, then hide them and their dates and reasons from the reviewer. A recommended submission earns ten points. A recommended deliberate pass loses one. A submission the reviewer missed gets its own line. I’ll divide by ten times the number of confirmed submissions only when that number is positive. Pending, unrecorded and comparison rows stay out of the score.
+
+## Where the 29 rows came from
+
+[The CSV](saved.csv) separates `captured_on` from the employer’s `published_on`. The first nine rows came from my app. Row 5 preserves the sales posting removed on the second pull. B01–C05 are ten public examples for the [title reviews](rounds.md). H01–H10 are ten other public examples for [the independent check](checks.md). Both comparison sets were collected from employer feeds on 20 December. The app labels reflect the original captures. A listing can change after capture.
+
+I keep contact information, full confirmation emails and private tracking links out of this public file.
+
+## A different question the descriptions can answer
+
+For screening, **yes** means the vacancy gives beginners an explicit route in, such as a graduate scheme or a paid internship. **No** means the job requires experience above zero without a stated alternative, or the work falls outside my target. **Unclear** covers missing evidence, including unconfirmed internship pay. These labels describe the vacancy. I check my own experience and eligibility separately.
 
 | ID | Original posting | Evidence from the saved description | Beginner route |
 | --- | --- | --- | --- |
@@ -22,12 +38,4 @@ This tests one part of screening. Someone can meet the experience requirement an
 | 8 | [Tamara · Associate Data Scientist](https://job-boards.eu.greenhouse.io/tamara/jobs/4849506101) | Fresh graduates qualify on experience. The title specifies Emirati nationality. | Yes |
 | 9 | [Tamara · Senior Data Engineering Manager](https://job-boards.eu.greenhouse.io/tamara/jobs/5017252101) | 4+ years managing engineering teams | No |
 
-## Reading the data
-
-[The CSV](saved.csv) holds the nine saved postings from 11 December 2026 and ten comparison postings read from employer feeds on 20 December. Those dates record when the data was collected. The employer’s publication date has its own column. Links can expire. The evidence notes preserve the deciding details from each snapshot.
-
-Rows 1–9 came from the app. Row 5 survives in the history because the first filter let it through. Rows H01–H10 were read separately for [the check](checks.md). They were never part of the nine-job inbox.
-
-## How I’ll score actual use
-
-For a later application test, keep a dated list of recommendations before revealing any outcomes. Mark **submitted** with a date and a private verification trail, **passed** with a reason, or **pending** if the decision is still open. Count a selected submission as +10, a selected deliberate pass as −1 and an unresolved case as unscored. List any submissions the shortlist missed. A recruiter’s rejection still means I applied.
+Row 8 is a useful reminder. The graduate programme passes the experience check. I still have to resolve the nationality restriction. Sponsorship alone would leave that question open.

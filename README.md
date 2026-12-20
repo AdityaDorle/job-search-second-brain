@@ -1,42 +1,37 @@
 # Job Search Second Brain
 
+[100xEngineers · Cohort 8 · Module 2 · Assignment 2 · Signal from noise](https://100x-curriculum.vercel.app/c8/module-2/lecture-16-deriving-harness-engineering/card)
+
 The newest job in my first batch had “AI” in the title. It also asked for six years in enterprise sales.
 
-That’s the problem I wanted to work on for **Assignment 2, Signal from noise**. I have about 45 minutes a day to look for early-career AI and data roles in India and the UAE. If I spend the first half of that time opening jobs I can’t apply for, I have very little left to tailor an application.
+I have 45 minutes a day for my job search. I want an AI Engineer job by the end of February 2027. If I spend half that time on openings I can’t apply for, I’m left with about twenty minutes to explain why someone should hire me.
 
-**Can I tell which jobs give a fresher a way in before I read every description?**
+I built a small Windows app to keep the original posting, the evidence I checked and my next action together. The notes in this repository are the part I use to decide where those twenty minutes go.
 
-## What happened when I tried it
+## What I learned
 
-On 11 December 2026, two pulls saved nine distinct postings. The first title review picked three. Two of those jobs asked for several years of experience. Once I asked for a concrete sign that the employer hired beginners, the shortlist fell to one. It was a graduate programme in Dubai with a nationality requirement.
+**A title can hide the most important number.** Two Delhi data scientist jobs made the first shortlist. One required three years, the other two. Asking for a sign that the employer accepted beginners left one graduate programme in Dubai. It had a nationality restriction. [See the nine jobs and the two follow-up lists](rounds.md).
 
-A second batch exposed a different mistake. A company mentioned new graduates in a paragraph about its team. The reviewer took that as evidence about the vacancy. I changed one line in my notes and ran the same ten examples again. [See which pick disappeared](checks.md).
+**Even an accurate quote can point to the wrong job.** A company said it employed new graduates. The sentence described its existing team. When I asked for evidence about the vacancy itself, the shortlist fell from three to two. The points stayed at 20 out of 20 because the uncertain job was already worth zero. [See the second opinion and rerun](checks.md).
 
-I can check the experience requirements against the original postings. I don’t have a submission history for this batch, so the scores here measure how well the shortlist identified a route in for beginners. Whether it predicts where I’ll apply is still open.
+**I also tried the notes on my own work.** An internship asked for a substantial AI project that had been evaluated carefully. I could explain how BillShield checks totals and taxes, and how users can confirm the extracted details. I still needed to show how often the model extracted the right values before anyone corrected them. That’s a more useful next step than adding another technology to my resume.
 
-## Read the assignment
+## What the scores cover
 
-| My working notes | What I use them for |
+I have nine saved jobs from 11 December and twenty other public postings collected for comparison. The scores measure how well the reviews identified openings that welcomed beginners. **My actual application history is unavailable, so the personal results are unscored.** A blank submission date tells me nothing about whether I passed on a role.
+
+| Assignment | Where to look |
 | --- | --- |
-| [me.md](me.md) | The job I want and how I decide which openings to read |
-| [now.md](now.md) | What I want to finish this week and the time available |
-| [told.md](told.md) | What to check before recommending a job or drafting a message |
-| [gaps.md](gaps.md) | Where a recommendation went wrong, what changed and what still fails |
+| Part 1 · My judgment | [My goal and evidence](me.md) · [This week](now.md) · [Standing instructions](told.md) · [Title reviews](rounds.md) |
+| Part 2 · Checking a recommendation | [Before and after](checks.md) · [Mistakes and fixes](gaps.md) |
+| Part 3 · A finished week | [7–13 December digest](digest.md) |
+| Evidence | [29 postings](saved.csv) · [What I count as used](used.md) · [Prompts and replies](prompts.md) |
 
-| Evidence | What you can check |
-| --- | --- |
-| [saved.csv](saved.csv) | Nine saved jobs and ten separate comparison postings, with dates and links |
-| [used.md](used.md) | What qualifies as an application and how I checked the nine descriptions |
-| [rounds.md](rounds.md) | The three title reviews, every pick and the points earned |
-| [checks.md](checks.md) | The ten new examples, a second opinion and a rerun |
-| [digest.md](digest.md) | Which jobs deserved application time on Friday, 11 December |
-| [prompts.md](prompts.md) | The instructions, inputs and replies behind the exercise |
-
-I used the professor’s example for the structure and evidence log. I kept that distinction in the application record. [Professor’s example](https://github.com/Siddhant-Goswami/second-brain-example)
+I followed the [professor’s example](https://github.com/Siddhant-Goswami/second-brain-example) for the file structure and evidence log. I used separate Codex sessions to review the postings and check the recommendations. The app itself runs locally and never sends the contents of my database to a model.
 
 ## The Windows app
 
-The app saves the posting, my assessment and the next action in one place. It uses Python, Tkinter and SQLite. Saved records are available offline. Refreshing employer boards needs an internet connection.
+The app uses Python, Tkinter and SQLite. Saved records are available offline. Refreshing employer boards needs an internet connection.
 
 ## Run it
 
@@ -109,7 +104,7 @@ With the default settings, **APPLY NOW** needs a fit score of at least **75**, c
 
 On first launch, the app creates `data/job-search.sqlite3` beside the source files. It contains your profile, captures, application history, contacts and notes. The repository includes blank profile fields, reusable templates and practice questions in `starter.json`. Each new installation starts its own database.
 
-Use **Back up database** in the main window to save a consistent SQLite copy. To inspect a backup without replacing your current records, make a copy of the backup and open that copy with the database option:
+Use **Back up database** in the main window to save a consistent SQLite copy. To inspect a backup without replacing your current records, make a copy of the backup and open that copy with the following command.
 
 ```powershell
 py -3 app.py --database "C:\Backups\job-search-review-copy.sqlite3"
@@ -133,6 +128,6 @@ Run the discovery tests from the project folder.
 py -3 -m unittest -v test_discovery
 ```
 
-The tests use temporary databases and sample postings. They cover repeat imports, a failed refresh, a job leaving and reappearing, and an imported job that already has your notes.
+The tests use temporary databases and sample postings. They cover repeat imports, a failed refresh, a job leaving and reappearing, an imported job that already has your notes, and experience ranges such as “1–3 years” or “2 to 7 years”.
 
 The app’s capture and ranking workflow draws on Varun’s *Second Brain* project. [Original repository](https://github.com/varunb1996/Second-Brain)

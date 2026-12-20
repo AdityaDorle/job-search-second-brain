@@ -1,8 +1,8 @@
-# Week of 7–13 December 2026
+# Part 3 · Week of 7–13 December 2026
 
-*Friday review, 11 December. The seven-day posting window was 5–11 December. This is a replay of that day’s saved inbox.*
+**Nine saved. Nine set aside for the week. No immediate picks.**
 
-**I’d send zero applications from this batch.** The only posting dated inside the window was a sales job. The graduate opening was published in April and had a nationality requirement.
+I saved all nine on Friday, 11 December. Only one was published that week. It was the sales job. I replayed the full Monday-to-Sunday window using the original nine captures, including the one the filter later removed. This was one day’s collection, so it can’t tell me what else appeared on the weekend.
 
 ## What the three boards returned
 
@@ -18,14 +18,21 @@ The earlier Sarvam pull explains why [the saved list](saved.csv) contains nine r
 ## The two links worth explaining
 
 - **[Sarvam · Document AI](https://jobs.ashbyhq.com/sarvam/bb8bcab4-3981-4b0b-b03f-100fb3d52c31)** was published on 8 December. The role involved enterprise sales and required at least six years. The word “AI” described the product. [What changed in the filter](gaps.md)
-- **[Tamara · Builders Program](https://job-boards.eu.greenhouse.io/tamara/jobs/4849506101)** accepted fresh graduates. Its title also specified Emirati nationality. The publication date was 27 April. I’d check all three details before putting a resume together. [The eligibility check](told.md)
+- **[Tamara · Builders Program](https://job-boards.eu.greenhouse.io/tamara/jobs/4849506101)** accepted fresh graduates. Its title also specified Emirati nationality. The publication date was 27 April. My need for UAE sponsorship is a separate question from the nationality restriction. [The eligibility check](told.md)
 
 ## What I’d do with the next 45 minutes
 
-Spend ten minutes finding another employer board and ten checking its newest openings. If one qualifies, spend twenty minutes tailoring the application. Otherwise, use that time to check another board. Take the last five minutes to record the result.
+The [replay](prompts.md) recommended looking for paid graduate roles that involve building and evaluating AI features. I’d spend ten minutes checking employer pages in my target cities and ten reading the eligibility requirements. If one qualifies, I’d spend twenty minutes matching its evaluation requirement to BillShield. Otherwise I’d check another board. The final five minutes go to logging the decision.
 
-The [digest prompt](prompts.md) also returned no immediate picks. It suggested daily search alerts. Those would need to be set up on a portal. The desktop app refreshes when I ask it to.
+**Course connection.** The replay suggested searching for “AI output evaluation.” No opening made the shortlist, so there were no per-job search terms or lecture matches to report. I supplied no course notes for this batch.
 
-## What happened afterwards
+## What I can verify about the week
 
-The snapshot has no recorded submissions for this batch. With no confirmed outcomes I can’t say whether the empty shortlist missed an application. The useful result for this week is narrower. A fresh date, a familiar technology and a graduate title each looked promising for a different reason. No single role had all three.
+| Question | Answer |
+| --- | --- |
+| What did the system recommend applying to? | Nothing from these nine postings. |
+| What did I actually submit? | Unknown. The captures have no verified submission records. |
+| Which applications did the digest miss? | Unknown. I can’t calculate misses or accuracy without the decisions. |
+| What changed as a result of the review? | The filter excluded the sales job on the second pull. The six other Sarvam matches stayed. |
+
+The weekly targets are ten considered applications and five personal messages. I won’t fill either total from the number of links saved.

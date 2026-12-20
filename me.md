@@ -2,25 +2,32 @@
 
 ## My North Star
 
-I want a first paid AI or data role in India or the UAE. My target is an offer by 31 March 2027 for a role where I can evaluate models, build data pipelines or help a team make decisions with data.
+By 28 February 2027, I want a paid, early-career AI Engineer job where I can build AI features and check their output against real data.
 
-*March is a proposed target for this draft. My weekly targets are 10 considered applications and 5 personal messages.*
+I’m open to Mumbai, Pune, Bengaluru, Delhi, Gurugram and the UAE, including Dubai. I need employer sponsorship to work in the UAE. My next choices are Generative AI Engineer, Data Engineer, Data Scientist and Data Analyst, in that order.
 
-My role order is AI Engineer, Generative AI Engineer, Data Engineer, Data Scientist, Data Analyst. I’ll look at the fifth choice before the first if the fifth takes graduates and the first asks for years of production experience.
+## What I can show
 
-## What changed after reading nine descriptions
+- **BillShield, my 100x Engineers project.** I built and deployed a bill review app with Python, FastAPI, JavaScript, Supabase and the Groq API. A user confirms the extracted details before Python checks totals and taxes. Usability testing turned up a question I’d ask in a demo. Does the amount already include tax?
+- **My master’s thesis.** I combined OpenAQ, CAMS and DWD data, scheduled preparation with Airflow and Spark, and built a Streamlit dashboard for pollution and temperature forecasts.
+- **ECG Health Analyzer.** I used a CNN-LSTM for arrhythmia classification and added SHAP and Grad-CAM to help explain predictions.
+- **Work experience.** At eRAY I automated environmental reports and built data workflows with Airflow, Spark, dbt and BigQuery. At Jio I worked on Python, SQL and Power BI for network planning. At Dev Quality I standardized management reporting in Excel.
 
-The two Delhi data scientist openings fooled the first two rounds. Both titles looked ordinary. One asked for three to six years, the other for two to five. The word missing from both titles was “senior.” I’d given that omission too much weight.
+## How I judge what I save
 
-In the third round the only pick was Tamara’s graduate programme. It was the first description worth opening for a different reason. It gave me an answer about experience and a separate question about nationality. Both mattered. [The three rounds](rounds.md)
-
-## How I judge a save
-
-- I check what the person will do before I trust the title. Sarvam’s Document AI opening was about selling the product.
-- I need a positive clue that the employer hires beginners. A neutral job title gets a second look if the requirements give me a reason.
-- I read the whole experience range before I decide. In “1–3 years” the first number is the one I need to check.
-- A paid internship can earn a closer look. If the posting is silent on compensation, I’ll ask before I set time aside for an assignment.
+- I check what the person will do before I trust the title.
+- I need a positive clue that the employer hires beginners.
 - The clue must describe who can apply for this opening. A sentence about who already works there is insufficient.
-- I’ll spend twenty minutes tailoring an application when I can back up the main requirement with my own work.
+- I read the whole experience range before I decide.
+- A paid internship can earn a closer look.
+- For an AI role I’d lead with BillShield. For a pipeline role I’d start with eRAY.
 
-That fifth rule came from a [separate check](checks.md). A company can employ recent graduates and still want an experienced person for the opening I’m reading.
+## What the title reviews taught me
+
+| Batch | Picks | Why I’d check them again |
+| --- | --- | --- |
+| A | 8, 1, 2 | The Delhi roles asked for three and two years. The Dubai graduate programme restricted nationality. |
+| B | B04, B03, B01 | B03 needed four years. B04 left pay unclear. B01 gave no explicit route for beginners. |
+| C | None | C01 is worth a second read if a project can count. That remains an open question. |
+
+These are [screening exercises](rounds.md). I count a job as used once I submit an application.
