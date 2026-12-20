@@ -1,8 +1,42 @@
 # Job Search Second Brain
 
-A Windows desktop app for finding and tracking early-career AI and data jobs in India and the UAE. It keeps the employer’s original posting beside your assessment, so when you come back to a role three days later, you can see why you saved it and what you meant to do next.
+The newest job in my first batch had “AI” in the title. It also asked for six years in enterprise sales.
 
-The app is written in Python. Tkinter provides the interface and SQLite stores your records on your computer. You can review saved jobs offline. Refreshing employer boards needs an internet connection.
+That’s the problem I wanted to work on for **Assignment 2, Signal from noise**. I have about 45 minutes a day to look for early-career AI and data roles in India and the UAE. If I spend the first half of that time opening jobs I can’t apply for, I have very little left to tailor an application.
+
+**Can I tell which jobs give a fresher a way in before I read every description?**
+
+## What happened when I tried it
+
+On 11 December 2026, two pulls saved nine distinct postings. The first title review picked three. Two of those jobs asked for several years of experience. Once I asked for a concrete sign that the employer hired beginners, the shortlist fell to one. It was a graduate programme in Dubai with a nationality requirement.
+
+A second batch exposed a different mistake. A company mentioned new graduates in a paragraph about its team. The reviewer took that as evidence about the vacancy. I changed one line in my notes and ran the same ten examples again. [See which pick disappeared](checks.md).
+
+I can check the experience requirements against the original postings. I don’t have a submission history for this batch, so the scores here measure how well the shortlist identified a route in for beginners. Whether it predicts where I’ll apply is still open.
+
+## Read the assignment
+
+| My working notes | What I use them for |
+| --- | --- |
+| [me.md](me.md) | The job I want and how I decide which openings to read |
+| [now.md](now.md) | What I want to finish this week and the time available |
+| [told.md](told.md) | What to check before recommending a job or drafting a message |
+| [gaps.md](gaps.md) | Where a recommendation went wrong, what changed and what still fails |
+
+| Evidence | What you can check |
+| --- | --- |
+| [saved.csv](saved.csv) | Nine saved jobs and ten separate comparison postings, with dates and links |
+| [used.md](used.md) | What qualifies as an application and how I checked the nine descriptions |
+| [rounds.md](rounds.md) | The three title reviews, every pick and the points earned |
+| [checks.md](checks.md) | The ten new examples, a second opinion and a rerun |
+| [digest.md](digest.md) | Which jobs deserved application time on Friday, 11 December |
+| [prompts.md](prompts.md) | The instructions, inputs and replies behind the exercise |
+
+I used the professor’s example for the structure and evidence log. TJ’s write-up helped me think about a saved item that’s still waiting for a decision. I kept that distinction in the application record. [Professor’s example](https://github.com/Siddhant-Goswami/second-brain-example) · [TJ’s example](https://github.com/Saiteja-hustle/TJ-Second-Brain)
+
+## The Windows app
+
+The app saves the posting, my assessment and the next action in one place. It uses Python, Tkinter and SQLite. Saved records are available offline. Refreshing employer boards needs an internet connection.
 
 ## Run it
 
@@ -10,7 +44,7 @@ The app is written in Python. Tkinter provides the interface and SQLite stores y
 2. Use Python 3.9 or newer with Tcl/Tk. The app uses the Python standard library, so you can skip the package-install step.
 3. Double-click **Launch Job Search.cmd**. In the **Find jobs** window, click **Refresh employer feeds** to collect the first batch.
 
-For a fresh checkout in PowerShell, run the following commands from the folder where you keep projects.
+To clone and run it from PowerShell, open the folder where you keep your projects and run the commands below.
 
 ```powershell
 git clone https://github.com/AdityaDorle/job-search-second-brain.git
@@ -93,7 +127,7 @@ The app opens that file for editing. To restore the default workspace, close all
 | `discover_window.py` | Discovery inbox, source controls and shortlist export |
 | `starter.json` | Tracker fields, default preferences and first-run content |
 
-Run the discovery tests from the project folder:
+Run the discovery tests from the project folder.
 
 ```powershell
 py -3 -m unittest -v test_discovery
@@ -101,4 +135,4 @@ py -3 -m unittest -v test_discovery
 
 The tests use temporary databases and sample postings. They cover repeat imports, a failed refresh, a job leaving and reappearing, and an imported job that already has your notes.
 
-The starting idea came from Varun’s *Second Brain* project, which collects job leads and ranks them against a personal career goal. This version puts that workflow in a local desktop app for an early-career search. [Original repository](https://github.com/varunb1996/Second-Brain)
+The app’s capture and ranking workflow draws on Varun’s *Second Brain* project. [Original repository](https://github.com/varunb1996/Second-Brain)
