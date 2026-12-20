@@ -32,7 +32,7 @@ I can check the experience requirements against the original postings. I don’t
 | [digest.md](digest.md) | Which jobs deserved application time on Friday, 11 December |
 | [prompts.md](prompts.md) | The instructions, inputs and replies behind the exercise |
 
-I used the professor’s example for the structure and evidence log. TJ’s write-up helped me think about a saved item that’s still waiting for a decision. I kept that distinction in the application record. [Professor’s example](https://github.com/Siddhant-Goswami/second-brain-example) · [TJ’s example](https://github.com/Saiteja-hustle/TJ-Second-Brain)
+I used the professor’s example for the structure and evidence log. I kept that distinction in the application record. [Professor’s example](https://github.com/Siddhant-Goswami/second-brain-example)
 
 ## The Windows app
 
